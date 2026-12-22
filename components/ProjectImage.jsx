@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 
-function ProjectImage({ images, type, aspect = 'landscape', size = 'full', title, text, columns = 2, onMediaClick }) {
+function ProjectImage({ images, type, aspect = 'landscape', size = 'full', title, text, columns = 2, intervalMs = 400, onMediaClick }) {
   const [currentIndex, setCurrentIndex] = useState(0)
   
   // Si no hay imágenes, mostrar placeholder
@@ -159,13 +159,13 @@ function ProjectImage({ images, type, aspect = 'landscape', size = 'full', title
           setCurrentIndex((prevIndex) => 
             prevIndex === images.length - 1 ? 0 : prevIndex + 1
           )
-        }, 400)
+        }, intervalMs)
 
         return () => clearInterval(interval)
       }, 100)
 
       return () => clearTimeout(timeout)
-    }, [images.length])
+    }, [images.length, intervalMs])
 
     return (
       <div className={`project-image-container ${aspectClass} ${sizeClass}`}>

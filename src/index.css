@@ -715,3 +715,16 @@ body {
     bottom: -2rem;
   }
 }
+
+/* The Gift Issue: preserve the original proportions of the carousel images. */
+#project-10 .project-image-container + .project-image-container {
+  background-color: transparent;
+}
+#project-10 .project-image-container + .project-image-container .project-image {
+  object-fit: contain;
+}
+@media (max-width: 768px) {
+  #project-10 .project-image-container + .project-image-container {
+    max-width: min(350px, 100%) !important;
+  }
+}

@@ -113,6 +113,7 @@ function App() {
                 aspect={block.aspect}
                 size={block.size}
                 columns={block.columns}
+                intervalMs={block.intervalMs}
                 text={block.text}
                 title={project.title}
                 onMediaClick={handleMediaClick}
