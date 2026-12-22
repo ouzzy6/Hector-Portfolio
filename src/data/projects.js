@@ -79,6 +79,35 @@ export const projects = [
     ]
   },
   {
+    id: 10,
+    title: 'The Gift Issue',
+    category: 'Campaign / Art dir',
+    year: '2026',
+    client: 'FOOTDISTRICT',
+    description: 'The Gift Issue is FOOTDISTRICT’s Christmas campaign, conceived as an editorial gift guide that brings together fashion, design and contemporary culture. Through a carefully curated selection of sneakers, apparel, accessories and lifestyle objects, the campaign celebrates the art of thoughtful gifting. An invitation to discover pieces with character that reflect the individuality of those who receive them and remain relevant long after the festive season.',
+    imageBlocks: [
+      {
+        type: 'single',
+        images: ['/images/gift-01-principal.jpg']
+      },
+      {
+        type: 'carousel',
+        size: 'small',
+        aspect: '4-5',
+        intervalMs: 1000,
+        images: [
+          '/images/gift-02-categories.jpg',
+          '/images/gift-04-search.jpg',
+          '/images/gift-05-mobile.jpg',
+          '/images/gift-06-accessories.jpg',
+          '/images/gift-07-luggage.jpg',
+          '/images/gift-08-ad.jpg',
+          '/images/gift-09-ad.jpg'
+        ]
+      }
+    ]
+  },
+  {
     id: 4,
     title: 'READY TO FESTIVAL',
     category: 'Campaign / Art dir',
